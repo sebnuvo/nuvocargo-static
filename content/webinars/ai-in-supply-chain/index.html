@@ -1,0 +1,1421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://js.hsforms.net/forms/embed/developer/19949343.js" defer></script>
+<title>AI in Supply Chain — Recording | Nuvocargo</title>
+<meta name="description" content="Watch the full recording and read the transcript from Nuvocargo's AI in Supply Chain panel with Deepak Chhugani, Peter Hasenkamp (fmr. Tesla/Lucid/Ford), and Miles Mattson (BCG).">
+<meta property="og:title" content="AI in Supply Chain — Recording | Nuvocargo">
+<meta property="og:description" content="58 minutes. A BCG partner, a former Tesla supply chain exec, and the Nuvocargo founder on what AI is actually changing in freight.">
+<meta property="og:image" content="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0557a57718dc824f0c2_hero-bg.jpg">
+<style>
+/* ── Fonts ── */
+@font-face{font-family:"Value Sans";src:url("https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/674fa22b8f43f0c01929b2fb_ValueSansPro-Medium.woff2") format("woff2"),url("https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/672bb96a723aa5a0370fa9e4_Value%20Sans%20Pro%20Medium.ttf") format("truetype");font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:"GT Super";src:url("https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/672bb9b63475776319285f4d_gt-medium.ttf") format("truetype");font-weight:500;font-style:normal;font-display:swap}
+
+/* ── Brand tokens ── */
+:root{
+  --brand-green:#1b473f;--brand-forest:#2c7452;--brand-cream:#faf8f6;
+  --brand-blue:#3e60b7;--brand-light-blue:#ddf2ff;--brand-ruby:#c5342d;
+  --brand-coral:#fe6b62;--brand-salmon:#f8d7cb;
+  --nv-green-1:#f2f9f5;--nv-green-2:#e9f2ee;--nv-green-3:#d5e9df;
+  --nv-green-4:#b8dbc8;--nv-green-5:#9ccfb5;--nv-green-6:#6dbe99;
+  --nv-green-7:#4baa81;--nv-green-8:#35936d;--nv-green-9:#2c7452;
+  --nv-green-10:#1d4733;--nv-green-11:#0e1e17;--nv-green-12:#09120e;
+  --nv-surface-1:#ffffff;--nv-surface-2:#faf8f6;--nv-surface-3:#ede9e6;
+  --nv-surface-4:#e0dbd7;--nv-surface-5:#d0ccc8;--nv-surface-6:#b5afa9;
+  --nv-surface-7:#99948f;--nv-surface-8:#65605b;--nv-surface-9:#434038;
+  --nv-surface-10:#34312d;--nv-surface-11:#1e1c19;--nv-surface-12:#14110e;
+  --font-sans:"Value Sans",system-ui,-apple-system,sans-serif;
+  --font-display:"GT Super",Georgia,serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  --text-0:.875rem;--text-1:1rem;--text-2:1.333rem;--text-3:1.777rem;
+  --text-4:2.369rem;--text-5:3.157rem;--text-6:4.209rem;
+  --radius-sm:6px;--radius-md:8px;--radius-lg:12px;--radius-xl:16px;--radius-pill:999px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --nav-h:72px;--container-max:1240px;--content-max:1120px;
+}
+
+/* ── Reset / base ── */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;padding-top:var(--nav-h);background:var(--brand-cream);color:var(--nv-surface-11);font-family:var(--font-sans);font-size:1rem;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5,h6{margin:0;color:var(--nv-surface-12)}
+h1,h2{font-family:var(--font-display);font-weight:500;letter-spacing:-0.02em;line-height:1.05}
+h3,h4,h5,h6{font-family:var(--font-sans);font-weight:500;letter-spacing:-0.01em}
+h1{font-size:var(--text-6)}h2{font-size:var(--text-5)}h3{font-size:var(--text-4)}
+p{margin:0 0 1rem}
+a{color:var(--nv-green-9);text-decoration:none}
+a:hover{color:var(--nv-green-10)}
+img{max-width:100%;display:block}
+
+/* ── Nav ── */
+.nv-nav{position:fixed;inset:0 0 auto;z-index:100;height:var(--nav-h);border-bottom:1px solid var(--nv-surface-4);background:var(--nv-surface-2)}
+.nv-nav__inner{max-width:var(--container-max);height:100%;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:24px}
+.nv-nav__logo img{height:24px}
+.nv-nav__divider{width:1px;height:20px;background:var(--nv-surface-5)}
+.nv-nav__spacer{flex:1}
+.nv-nav__link{padding:8px 10px;border-radius:var(--radius-pill);font:500 14px var(--font-sans);color:var(--nv-surface-11);transition:background .18s var(--ease),color .18s var(--ease)}
+.nv-nav__link:hover{background:var(--nv-green-1);color:var(--nv-green-10)}
+.nv-nav__cta{display:flex}
+
+/* ── Buttons ── */
+.nv-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:0;padding:0 12px;height:28px;border-radius:999px;border:1px solid transparent;font:500 14px var(--font-sans);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease),transform .18s var(--ease)}
+.nv-btn--lg{height:36px;padding:0 20px;font-size:1rem}
+.nv-btn--primary{background:var(--nv-green-9);color:var(--nv-surface-1)}
+.nv-btn--primary:hover{background:var(--nv-green-10);color:var(--nv-surface-1);transform:translateY(-1px)}
+.nv-btn--secondary{background:var(--nv-surface-1);color:var(--nv-surface-11);border-color:var(--nv-surface-5)}
+.nv-btn--secondary:hover{background:var(--nv-surface-3);color:var(--nv-surface-11)}
+.nv-btn--on-hero{background:var(--nv-surface-3);color:var(--nv-surface-11);border-color:var(--nv-surface-5)}
+.nv-btn--on-hero:hover{background:var(--nv-surface-1);color:var(--nv-surface-11);transform:translateY(-1px)}
+.nv-btn--ghost-light{background:transparent;color:var(--nv-surface-2);border-color:rgba(250,248,246,.24)}
+.nv-btn--ghost-light:hover{background:rgba(250,248,246,.08);color:var(--nv-surface-2)}
+
+/* ── Hero ── */
+.hero-banner{position:relative;min-height:auto;margin-top:calc(-1 * var(--nav-h));padding-top:var(--nav-h);overflow:hidden}
+.hero-banner__bg{position:absolute;inset:0;background:url('https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0557a57718dc824f0c2_hero-bg.jpg') center center/cover no-repeat}
+.hero-banner__tint{position:absolute;inset:0;background:linear-gradient(90deg,rgba(250,248,246,.94) 0%,rgba(250,248,246,.88) 36%,rgba(250,248,246,.68) 58%,rgba(250,248,246,.28) 100%),linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(27,71,63,.08) 100%)}
+.hero-banner__inner{position:relative;z-index:1;max-width:var(--container-max);margin:0 auto;padding:80px 40px 64px}
+.hero-banner__grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(460px,680px);align-items:center;gap:32px}
+.globe-stage{position:relative;width:100%;height:100%;min-height:420px}
+.globe-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;animation:globe-fade 1.8s ease-out .2s both}
+@keyframes globe-fade{from{opacity:0}to{opacity:1}}
+.hero-banner__content{position:relative;z-index:2}
+.hero-banner__meta{display:inline-flex;align-items:center;gap:12px;margin-bottom:24px;padding:6px 12px 6px 6px;border:1px solid var(--nv-surface-5);border-radius:var(--radius-pill);background:var(--nv-surface-1);color:var(--nv-surface-10);font:500 12px var(--font-sans);letter-spacing:.14em;text-transform:uppercase}
+.hero-banner__pill{padding:4px 10px;border-radius:var(--radius-pill);background:var(--nv-green-10);color:var(--nv-surface-1);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.hero-banner__pill--rec{background:var(--nv-green-10)}
+.hero-banner__title{max-width:12ch;margin:0 0 10px;font:500 clamp(42px,5vw,72px)/.98 var(--font-display);letter-spacing:-0.025em;color:var(--brand-green);text-wrap:balance}
+.hero-banner__subtitle{max-width:32ch;margin:0 0 18px;font:500 clamp(1.125rem,1.8vw,1.333rem)/1.3 var(--font-sans);letter-spacing:-0.01em;color:var(--nv-green-10)}
+.hero-banner__lead{max-width:58ch;margin:0 0 28px;font-size:16px;line-height:1.55;color:var(--nv-surface-10)}
+.hero-banner__actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
+.hero-banner__micro{margin:0 0 24px;font-size:13px;color:var(--nv-surface-8)}
+.hero-banner__presented{display:grid;gap:14px}
+.hero-banner__presented-label{font:500 12px var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--nv-surface-8)}
+.hero-banner__partner-row{display:flex;flex-wrap:nowrap;gap:24px;align-items:center;justify-content:flex-start}
+.hero-banner__partner{display:inline-flex;align-items:center;justify-content:center;height:28px;padding:0;border:0;border-radius:0;background:transparent}
+.hero-banner__partner-mark{display:block;height:100%;background:var(--nv-surface-7);-webkit-mask-image:var(--logo-src);-webkit-mask-position:center;-webkit-mask-repeat:no-repeat;-webkit-mask-size:contain;mask-image:var(--logo-src);mask-position:center;mask-repeat:no-repeat;mask-size:contain}
+.hero-banner__partner--tesla .hero-banner__partner-mark{width:88px}
+.hero-banner__partner--bcg .hero-banner__partner-mark{width:84px}
+.hero-banner__partner--nuvocargo .hero-banner__partner-mark{width:194px}
+.hero-banner__media{position:relative;display:flex;align-items:center;justify-content:flex-end;align-self:stretch;min-height:580px;overflow:visible;z-index:0}
+.hero-banner__image-frame{width:100%;max-width:520px;border:1px solid var(--nv-surface-5);border-radius:var(--radius-lg);padding:12px;background:var(--nv-surface-1)}
+.hero-banner__image{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:calc(var(--radius-lg) - 4px)}
+
+/* ── Sections ── */
+.section{padding:96px 0;text-align:left}
+.section--muted{background:var(--nv-surface-2)}
+.section__inner{max-width:var(--container-max);margin:0 auto;padding:0 40px;text-align:left}
+.section__head{max-width:760px;margin-bottom:40px;text-align:left}
+.eyebrow{font:500 12px var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--nv-surface-8)}
+.eyebrow--accent{color:var(--nv-green-9)}
+.eyebrow--light{color:rgba(250,248,246,.72)}
+.section__title{margin:14px 0 12px;font:500 clamp(1.777rem,3vw,2.369rem)/1.15 var(--font-sans);letter-spacing:-0.015em;color:var(--nv-surface-11);text-wrap:balance}
+.section__lead{margin:0;font-size:18px;line-height:1.55;color:var(--nv-surface-8)}
+.section__cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:12px;margin-top:40px}
+
+/* ── Speakers ── */
+.speakers-section{background:var(--nv-surface-2)}
+.speakers-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+.spk-card{display:flex;flex-direction:column;padding:0;background:var(--nv-surface-1);border:0;border-radius:var(--radius-lg);box-shadow:none;overflow:hidden}
+.spk-card__photo{width:100%;aspect-ratio:5/4;background:var(--nv-surface-3);overflow:hidden}
+.spk-card__photo img{width:100%;height:100%;object-fit:cover;display:block}
+.spk-card__body{position:relative;display:flex;flex-direction:column;gap:16px;padding:22px 22px 24px;flex:1 1 auto}
+.spk-card__meta{min-width:0;display:flex;flex-direction:column;gap:4px;padding-right:44px}
+.spk-card__name-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.spk-card__name{font:500 1.25rem/1.2 var(--font-sans);letter-spacing:-0.01em;color:var(--nv-surface-11)}
+.spk-card__pill{display:inline-flex;align-items:center;padding:3px 10px;border-radius:var(--radius-pill);font:500 11px var(--font-sans);letter-spacing:.08em;text-transform:uppercase;background:var(--nv-surface-3);color:var(--nv-surface-10)}
+.spk-card__pill--moderator{background:var(--nv-green-2);color:var(--nv-green-10)}
+.spk-card__title{margin:0;font-size:15px;line-height:1.45;color:var(--nv-surface-9)}
+.spk-card__bio{margin:0;font-size:15px;line-height:1.6;color:var(--nv-surface-10)}
+.spk-card__foot{margin-top:auto;padding-top:18px;border-top:1px solid var(--nv-surface-3)}
+.spk-card__logos-row{display:flex;align-items:center;gap:14px;flex-wrap:nowrap;min-width:0;min-height:66px}
+.spk-card__logo{height:20px;width:auto;flex:0 0 auto}
+.spk-card__logo--ford{height:22px}
+.spk-card__logo--tesla{height:11px}
+.spk-card__logo--lucid{height:7px}
+.spk-card__logo--boston-consulting-group{height:18px}
+.spk-card__logo--nuvocargo{height:16px}
+.spk-card__logo--y-combinator{height:66px}
+.spk-card__social{position:absolute;top:16px;right:16px;width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;color:var(--nv-surface-9);border:1px solid var(--nv-surface-4);background:var(--nv-surface-1);transition:color .15s var(--ease),border-color .15s var(--ease),background .15s var(--ease);z-index:2}
+.spk-card__social svg{width:16px;height:16px}
+.spk-card__social:hover{color:var(--nv-surface-1);background:var(--nv-green-10);border-color:var(--nv-green-10)}
+@media(hover:hover) and (pointer:fine){
+  .spk-card__bio{opacity:0;max-height:0;margin:0;overflow:hidden;transition:opacity .2s var(--ease),max-height .25s var(--ease)}
+  .spk-card:hover .spk-card__bio,.spk-card:focus-within .spk-card__bio{opacity:1;max-height:260px}
+}
+
+/* ── Closing / CTA ── */
+.closing{padding:88px 0;background:var(--brand-green)}
+.closing__inner{max-width:var(--container-max);margin:0 auto;padding:0 40px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
+.closing__content{max-width:720px}
+.closing__title{margin:14px 0 16px;font:500 clamp(1.777rem,3.2vw,2.369rem)/1.15 var(--font-sans);letter-spacing:-0.015em;color:var(--nv-surface-2)}
+.closing__lead{margin:0;font-size:18px;line-height:1.55;color:rgba(250,248,246,.8)}
+.closing__actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+.closing__micro{margin:12px 0 0;font-size:13px;color:rgba(250,248,246,.64);text-align:right}
+
+/* ── Footer ── */
+.footer{background:var(--nv-surface-2);border-top:1px solid var(--nv-surface-4);padding:28px 0}
+.footer__inner{max-width:var(--container-max);margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer__brand img{height:22px}
+.footer__meta{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--nv-surface-8)}
+.footer__meta a{color:var(--nv-surface-9)}
+.footer__meta a:hover{color:var(--nv-green-9)}
+
+/* ── Modal (gate) ── */
+.wb-modal{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:24px;animation:wb-fade .18s var(--ease)}
+.wb-modal__backdrop{position:absolute;inset:0;background:rgba(20,17,14,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.wb-modal__panel{position:relative;width:100%;max-width:560px;max-height:calc(100vh - 48px);overflow-y:auto;background:var(--nv-surface-1);border:1px solid var(--nv-surface-4);border-radius:var(--radius-lg);padding:40px;box-shadow:0 20px 60px rgba(20,17,14,.25),0 4px 12px rgba(20,17,14,.12);animation:wb-pop .22s var(--ease)}
+.wb-modal__close{position:absolute;top:14px;right:14px;width:36px;height:36px;border:none;border-radius:50%;background:transparent;color:var(--nv-surface-9);font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .15s var(--ease),color .15s var(--ease)}
+.wb-modal__close:hover{background:var(--nv-surface-3);color:var(--nv-surface-12)}
+.wb-modal__eyebrow{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--nv-green-9);font-weight:500;margin-bottom:12px}
+.wb-modal__title{font-family:var(--font-display);font-weight:500;font-size:2.369rem;line-height:1.1;letter-spacing:-0.015em;color:var(--nv-surface-12);margin:0 0 8px}
+.wb-modal__lead{color:var(--nv-surface-8);margin:0 0 24px}
+.wb-modal__micro{margin:16px 0 0;font-size:13px;color:var(--nv-surface-8);text-align:center}
+.wb-modal__check{width:64px;height:64px;margin:0 auto 20px;border-radius:50%;background:var(--nv-green-1);color:var(--nv-green-9);display:flex;align-items:center;justify-content:center}
+.wb-modal__check svg{width:32px;height:32px}
+.wb-modal__thanks{text-align:center}
+.wb-modal .hs-form-html,.wb-modal .hs-form-html *,.wb-modal .hs-form-html input,.wb-modal .hs-form-html select,.wb-modal .hs-form-html button,.wb-modal .hs-form-html label{font-family:var(--font-sans),system-ui,sans-serif!important}
+.wb-modal .hs-form-html h1,.wb-modal .hs-form-html h2,.wb-modal .hs-form-html h3,.wb-modal .hs-form-html .hs-richtext,.wb-modal .hs-form-html>img{display:none!important}
+.wb-modal .hs-form-field{margin-bottom:16px}
+.wb-modal .hs-form-field>label{display:block;font-size:14px;color:var(--nv-surface-9);font-weight:500;margin-bottom:6px}
+.wb-modal .hs-form-required{color:var(--brand-ruby);margin-left:3px}
+.wb-modal input.hs-input,.wb-modal select.hs-input,.wb-modal textarea.hs-input{width:100%;padding:11px 14px;font:inherit;background:var(--nv-surface-1);color:var(--nv-surface-12);border:1px solid var(--nv-surface-5);border-radius:var(--radius-md);transition:border-color .15s var(--ease),box-shadow .15s var(--ease)}
+.wb-modal input.hs-input:focus,.wb-modal select.hs-input:focus{outline:none;border-color:var(--nv-green-9);box-shadow:0 0 0 3px rgba(44,116,82,.15)}
+.wb-modal .hs-error-msg,.wb-modal .hs-error-msgs label{color:var(--brand-ruby);font-size:13px}
+.wb-modal .hs-error-msgs{list-style:none;padding:0;margin:6px 0 0}
+.wb-modal .legal-consent-container{font-size:13px;color:var(--nv-surface-8);margin-top:8px}
+.wb-modal .hs-submit{margin-top:8px}
+.wb-modal .hs-button,.wb-modal input[type="submit"].hs-button{background:var(--nv-green-9);color:var(--nv-surface-1);border:none;padding:12px 24px;border-radius:var(--radius-md);font:500 1rem var(--font-sans);cursor:pointer;width:100%;transition:background .15s var(--ease),transform .15s var(--ease)}
+.wb-modal .hs-button:hover{background:var(--nv-green-10);transform:translateY(-1px)}
+@keyframes wb-fade{from{opacity:0}to{opacity:1}}
+@keyframes wb-pop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+
+/* ── Themes carousel ── */
+.themes-section{padding-top:0}
+.themes-controls{display:flex;gap:10px;margin:-8px 0 24px}
+.themes-controls__btn{width:36px;height:36px;border-radius:999px;border:1px solid var(--nv-surface-5);background:var(--nv-surface-1);color:var(--nv-surface-11);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease)}
+.themes-controls__btn:hover:not(:disabled){background:var(--nv-green-1);border-color:var(--nv-green-5);color:var(--nv-green-10)}
+.themes-controls__btn:disabled{opacity:.35;cursor:default}
+.themes-carousel-wrap{position:relative;min-width:0}
+.themes-carousel-wrap::after{content:'';position:absolute;top:0;right:0;width:88px;height:360px;pointer-events:none;background:linear-gradient(90deg,rgba(250,248,246,0) 0%,var(--brand-cream) 100%)}
+.themes-carousel{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,420px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.themes-carousel::-webkit-scrollbar{display:none}
+.themes-carousel .topic-card{scroll-snap-align:start}
+.themes-pagination{display:flex;gap:8px;margin-top:20px}
+.themes-pagination__dot{width:28px;height:3px;border:0;border-radius:999px;background:var(--nv-surface-4);padding:0;cursor:pointer}
+.themes-pagination__dot.is-active{background:var(--nv-green-9)}
+.topic-card{position:relative;min-height:360px;border:1px solid var(--nv-surface-5);border-radius:var(--radius-lg);background:var(--nv-surface-1);transition:transform .18s var(--ease),border-color .18s var(--ease);overflow:hidden}
+.topic-card::before{content:'';position:absolute;inset:0 auto auto 0;width:100%;height:4px;border-radius:12px 12px 0 0;background:var(--accent)}
+.topic-card:hover{transform:translateY(-2px);border-color:var(--nv-green-6)}
+.topic-card__image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.topic-card__overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,71,63,.08) 0%,rgba(27,71,63,.18) 38%,rgba(29,71,51,.8) 100%)}
+.topic-card__content{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;min-height:100%;padding:24px}
+.topic-card__tag{font:500 11px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,246,.78);margin-bottom:8px}
+.topic-card__title{margin:0;max-width:16ch;font:500 1.333rem/1.3 var(--font-sans);letter-spacing:-0.01em;color:var(--nv-surface-1);text-wrap:balance}
+.topic-card__body{margin:16px 0 0;font-size:15px;line-height:1.55;color:rgba(250,248,246,.84);max-width:34ch}
+@media(hover:hover) and (pointer:fine){
+  .topic-card__body{opacity:0;transform:translateY(8px);max-height:0;overflow:hidden;margin-top:0;transition:opacity .18s var(--ease),transform .18s var(--ease),max-height .18s var(--ease),margin-top .18s var(--ease)}
+  .topic-card:hover .topic-card__body{opacity:1;transform:translateY(0);max-height:220px;margin-top:16px}
+}
+@media(max-width:840px){
+  .themes-carousel-wrap::after{width:56px}
+  .themes-carousel{grid-auto-columns:100%}
+}
+
+/* ── HubSpot form overrides inside gate panel ── */
+.gate-panel .hs-form-html,
+.gate-panel .hs-form-html *,
+.gate-panel .hs-form-html input,
+.gate-panel .hs-form-html select,
+.gate-panel .hs-form-html textarea,
+.gate-panel .hs-form-html button,
+.gate-panel .hs-form-html label{font-family:var(--font-sans),system-ui,sans-serif!important}
+.gate-panel .hs-form-html h1,
+.gate-panel .hs-form-html h2,
+.gate-panel .hs-form-html h3,
+.gate-panel .hs-form-html .hs-richtext,
+.gate-panel .hs-form-html .hs-form-richtext,
+.gate-panel .hs-form-html>img,
+.gate-panel .hs-form-html .submitted-message{display:none!important}
+.gate-panel .hs-form-field{margin-bottom:14px}
+.gate-panel .hs-form-field>label,
+.gate-panel .hs-form-field label.hs-main-font-element{display:block;font-size:14px;color:var(--nv-surface-9);font-weight:500;margin-bottom:6px}
+.gate-panel .hs-form-required{color:var(--brand-ruby);margin-left:3px}
+.gate-panel input.hs-input,
+.gate-panel select.hs-input,
+.gate-panel textarea.hs-input{width:100%;padding:11px 14px;font:400 1rem var(--font-sans);background:var(--nv-surface-1);color:var(--nv-surface-12);border:1px solid var(--nv-surface-5);border-radius:var(--radius-md);outline:none;transition:border-color .15s var(--ease),box-shadow .15s var(--ease);box-sizing:border-box}
+.gate-panel input.hs-input:focus,
+.gate-panel select.hs-input:focus{border-color:var(--nv-green-9);box-shadow:0 0 0 3px rgba(44,116,82,.15)}
+.gate-panel .hs-error-msgs{list-style:none;padding:0;margin:6px 0 0}
+.gate-panel .hs-error-msg,
+.gate-panel .hs-error-msgs label{color:var(--brand-ruby);font-size:13px}
+.gate-panel .legal-consent-container{font-size:13px;color:var(--nv-surface-8);margin-top:8px;line-height:1.5}
+.gate-panel .hs-submit{margin-top:8px}
+.gate-panel .hs-button,
+.gate-panel input[type="submit"].hs-button{background:var(--nv-green-9);color:var(--nv-surface-1);border:none;padding:13px 24px;border-radius:var(--radius-md);font:500 1rem var(--font-sans);cursor:pointer;width:100%;transition:background .15s var(--ease),transform .15s var(--ease)}
+.gate-panel .hs-button:hover{background:var(--nv-green-10);transform:translateY(-1px)}
+
+/* ── Video section — same cream background as transcript ── */
+.video-section{padding:96px 0;background:var(--brand-cream)}
+.video-section .section__title{color:var(--nv-surface-11)}
+.video-section .section__lead{color:var(--nv-surface-8)}
+.video-section .eyebrow{color:var(--nv-green-9)}
+.video-wrap{position:relative;aspect-ratio:16/9;border-radius:var(--radius-lg);overflow:hidden;background:#000;box-shadow:0 12px 48px rgba(0,0,0,.18)}
+.video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;transition:filter .5s ease}
+.video-wrap.is-gated iframe{filter:blur(18px) brightness(.72);transform:scale(1.06)}
+.video-gate{position:absolute;top:0;left:0;width:100%;height:100%;z-index:10;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.12);transition:opacity .35s var(--ease)}
+.video-gate.is-hidden{opacity:0;pointer-events:none}
+.gate-panel{background:var(--nv-surface-1);border:1px solid var(--nv-surface-4);border-radius:var(--radius-lg);padding:40px;max-width:420px;width:90%;box-shadow:0 20px 60px rgba(20,17,14,.25);flex-shrink:0}
+.gate-eyebrow{font:500 12px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--nv-green-9);margin-bottom:12px}
+.gate-title{font-family:var(--font-display);font-weight:500;font-size:var(--text-4);line-height:1.1;letter-spacing:-0.015em;color:var(--nv-surface-12);margin:0 0 8px}
+.gate-lead{font-size:15px;color:var(--nv-surface-8);margin:0 0 24px;line-height:1.5}
+.gate-micro{font-size:13px;color:var(--nv-surface-8);margin:12px 0 0;text-align:center}
+.gate-panel{position:relative}
+.gate-close{position:absolute;top:12px;right:12px;width:30px;height:30px;border:none;border-radius:50%;background:var(--nv-surface-3);color:var(--nv-surface-8);font-size:18px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .15s}
+.gate-close:hover{background:var(--nv-surface-4);color:var(--nv-surface-11)}
+.gate-thanks{display:none;flex-direction:column;align-items:center;text-align:center;gap:8px}
+.gate-thanks.is-visible{display:flex}
+.gate-thanks__check{width:64px;height:64px;border-radius:50%;background:var(--nv-green-1);color:var(--nv-green-9);display:flex;align-items:center;justify-content:center;margin-bottom:8px}
+.gate-thanks__check svg{width:32px;height:32px}
+
+/* ── Hero color logos ── */
+.hero-logos{display:flex;align-items:center;gap:14px;flex-wrap:nowrap;overflow:visible}
+.hero-logo{height:18px;width:auto;display:block;object-fit:contain;flex-shrink:0}
+.hero-logo--nuvocargo{height:16px}
+.hero-logo--yc{height:22px}
+.hero-logo--tesla{height:12px}
+.hero-logo--lucid{height:9px}
+.hero-logo--ford{height:26px}
+.hero-logo--bcg{height:15px}
+.hero-logos__div{width:1px;height:20px;background:var(--nv-surface-5);flex-shrink:0}
+
+/* ── Audio player ── */
+.audio-player{display:flex;align-items:center;gap:16px;background:var(--nv-surface-1);border:1px solid var(--nv-surface-4);border-radius:var(--radius-xl);padding:16px 24px;margin-bottom:48px}
+.audio-player__btn{width:44px;height:44px;border-radius:50%;background:var(--nv-green-9);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;transition:background .15s var(--ease),transform .15s var(--ease)}
+.audio-player__btn:hover{background:var(--nv-green-10);transform:scale(1.06)}
+.audio-player__btn svg{width:16px;height:16px;margin-left:2px}
+.audio-player__btn.is-playing svg{margin-left:0}
+.audio-player__meta{display:flex;flex-direction:column;gap:2px;min-width:0}
+.audio-player__label{font:500 13px var(--font-sans);color:var(--nv-surface-10);white-space:nowrap}
+.audio-player__sub{font:400 11px var(--font-sans);color:var(--nv-surface-7)}
+.audio-player__scrubber{flex:1;cursor:pointer;padding:10px 0;min-width:80px}
+.audio-player__track{height:4px;background:var(--nv-surface-4);border-radius:2px;position:relative;overflow:hidden}
+.audio-player__fill{height:100%;background:var(--nv-green-9);border-radius:2px;width:0%;transition:width .1s linear}
+.audio-player__time{font:400 12px var(--font-mono);color:var(--nv-surface-7);white-space:nowrap;flex-shrink:0}
+@media(max-width:640px){.audio-player{padding:14px 16px;gap:12px}.audio-player__meta{display:none}}
+
+/* ── Transcript ── */
+.transcript-section{padding:96px 0}
+.tx-layout{display:grid;grid-template-columns:200px 1fr;gap:56px;align-items:start}
+.tx-toc{position:sticky;top:calc(var(--nav-h) + 24px);padding:0}
+.tx-toc__label{font:600 11px var(--font-sans);letter-spacing:.1em;text-transform:uppercase;color:var(--nv-surface-6);margin-bottom:14px}
+.tx-toc__list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.tx-toc__item a{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:var(--radius-md);font-size:var(--text-0);color:var(--nv-surface-7);line-height:1.3;transition:background .15s,color .15s}
+.tx-toc__item a:hover{background:var(--nv-green-1);color:var(--nv-green-9)}
+.tx-toc__item.is-active a{color:var(--nv-green-10);font-weight:600}
+.tx-toc__num{font-size:11px;color:var(--nv-surface-5);min-width:14px;flex-shrink:0}
+
+/* Blocks — no boxes, just spaced sections */
+.tx-blocks{display:flex;flex-direction:column;gap:64px}
+.tx-block{}
+
+/* Section header — flat label with rule */
+.tx-block__hdr{display:flex;align-items:center;gap:12px;padding-bottom:20px;border-bottom:1.5px solid var(--nv-surface-4);margin-bottom:0}
+.tx-block__badge{width:24px;height:24px;border-radius:50%;background:var(--nv-green-9);color:#fff;font:700 11px var(--font-sans);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.tx-block__title{font:600 var(--text-1)/1.2 var(--font-sans);color:var(--nv-surface-11)}
+.tx-block__sep{flex:1}
+.tx-block__time{font:400 11px var(--font-mono);color:var(--nv-surface-6)}
+
+/* Speaker turns — flat rows, no box */
+.tx-turn{display:grid;grid-template-columns:64px 1fr;gap:0;padding:20px 0;border-bottom:1px solid var(--nv-surface-3)}
+.tx-turn:last-child{border-bottom:none}
+.tx-turn__who{display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:3px}
+.tx-turn__avatar{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid var(--nv-surface-3);flex-shrink:0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.tx-turn__name{font:600 10px var(--font-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--nv-surface-7);text-align:center;line-height:1.2;max-width:52px}
+.tx-turn__text{font-size:var(--text-0);line-height:1.8;color:var(--nv-surface-9);padding-left:4px}
+.tx-turn__text p{margin:0 0 .8em}
+.tx-turn__text p:last-child{margin-bottom:0}
+
+/* Highlighted turns — subtle green tint, no box */
+.tx-turn--hl{background:var(--nv-green-1);border-radius:var(--radius-md);padding:20px 16px;margin:0 -16px;border-bottom:none}
+.tx-turn--hl+.tx-turn{padding-top:20px}
+.tx-turn--hl .tx-turn__text{color:var(--nv-green-11)}
+
+/* ── Responsive ── */
+@media(max-width:1120px){
+  .hero-banner__grid,.closing__inner{grid-template-columns:1fr}
+  .hero-banner__media{min-height:420px;justify-content:center}
+  .speakers-grid{grid-template-columns:1fr;gap:8px}
+}
+@media(max-width:860px){
+  .tx-layout{grid-template-columns:1fr}
+  .tx-toc{display:none}
+}
+@media(max-width:640px){
+  .nv-nav__divider,.nv-nav__link{display:none}
+  .nv-nav__inner,.hero-banner__inner,.section__inner,.closing__inner,.footer__inner{padding-left:20px;padding-right:20px}
+  .section,.closing{padding:72px 0}
+  .hero-banner__inner{padding-top:72px;padding-bottom:64px}
+  .hero-banner__title{font-size:42px}
+  .tx-turn{grid-template-columns:64px 1fr}
+  .tx-turn__who{padding:12px 8px 12px 12px}
+  .tx-turn__text{padding:12px 16px 12px 12px}
+  .wb-modal{padding:12px}
+  .wb-modal__panel{padding:32px 22px}
+}
+
+/* ── Webflow overrides ── */
+:root{--nav-h:0px}
+/* Hero: single column, no globe */
+.hero-banner{margin-top:0;padding-top:80px}
+.hero-banner__grid{grid-template-columns:minmax(0,680px)}
+.hero-banner__inner{padding-top:80px!important}
+/* Transcript: remove any box appearance */
+.transcript-section{background:transparent!important}.section.transcript-section{background:transparent!important}
+.tx-toc{top:24px}
+/* Reset Webflow's embed wrapper so it doesn't add a card/box */
+.w-embed{background:transparent!important;border:none!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero-banner">
+  <div class="hero-banner__bg"></div>
+  <div class="hero-banner__tint"></div>
+  <div class="hero-banner__inner">
+    <div class="hero-banner__grid">
+      <div class="hero-banner__content">
+        <div class="hero-banner__meta">
+          <span class="hero-banner__pill hero-banner__pill--rec">Recording</span>
+          <span>May 14, 2026 · 58 min</span>
+        </div>
+        <h1 class="hero-banner__title">Where does AI investment pay off in supply chain?</h1>
+        <p class="hero-banner__subtitle">What's working now, what's still hype, and what to do before your next build-vs-buy decision.</p>
+<div class="hero-banner__actions">
+          <a href="#video" class="nv-btn nv-btn--primary nv-btn--lg">Watch the recording</a>
+          <a href="#transcript" class="nv-btn nv-btn--on-hero nv-btn--lg">Read the transcript</a>
+        </div>
+        <p class="hero-banner__micro">Free · 58 min · Full transcript below</p>
+        <div class="hero-banner__presented">
+          <div class="hero-banner__presented-label">Featuring perspectives from</div>
+          <div class="hero-logos">
+            <img class="hero-logo hero-logo--yc" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69ebdb3bd7a60eb62c62c06b_ycombinator-ar21.svg" alt="Y Combinator">
+            <div class="hero-logos__div"></div>
+            <img class="hero-logo hero-logo--tesla" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab055ed9e8cc77c64e13a_logo-tesla.svg" alt="Tesla">
+            <img class="hero-logo hero-logo--lucid" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69ebdb485e0655cb9d12c210_Lucid_Motors_logo.svg" alt="Lucid">
+            <img class="hero-logo hero-logo--ford" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69ebdb48838aa8c6a0f82a41_Ford_logo_flat.svg" alt="Ford">
+            <div class="hero-logos__div"></div>
+            <img class="hero-logo hero-logo--bcg" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab05572d9816af5bef03b_logo-bcg.svg" alt="BCG">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPEAKERS -->
+<section class="section speakers-section" id="speakers">
+  <div class="section__inner">
+    <div class="section__head">
+      <div class="eyebrow eyebrow--accent">Who you heard from</div>
+      <h2 class="section__title">An operator, a consultant, and a founder.</h2>
+      <p class="section__lead">Different vantage points on the same question: where does AI create real leverage in freight, and where is the market still early?</p>
+    </div>
+    <div class="speakers-grid">
+
+      <article class="spk-card">
+        <div class="spk-card__photo">
+          <img src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="Deepak Chhugani">
+        </div>
+        <div class="spk-card__body">
+          <a href="https://www.linkedin.com/in/deepakchhugani/" class="spk-card__social" target="_blank" rel="noopener" aria-label="Deepak on LinkedIn">
+            <svg width="100%" height="100%" viewBox="0 0 20 20" fill="none"><path d="M4.98 3.5C4.98 4.605 4.09 5.5 3 5.5S1.02 4.605 1.02 3.5C1.02 2.395 1.91 1.5 3 1.5s1.98.895 1.98 2zM5 7H1v12h4V7zm6.3 0H7.35v12h3.95v-6.3c0-3.67 4.77-4 4.77 0V19H20v-7.67c0-6.17-7.06-5.94-8.7-2.9V7z" fill="currentColor"/></svg>
+          </a>
+          <div class="spk-card__meta">
+            <div class="spk-card__name-row">
+              <span class="spk-card__name">Deepak Chhugani</span>
+              <span class="spk-card__pill spk-card__pill--moderator">Moderator</span>
+            </div>
+            <p class="spk-card__title">CEO &amp; Co-Founder, Nuvocargo</p>
+          </div>
+          <p class="spk-card__bio">Building Nuvocargo from a US–Mexico cross-border 3PL into a full-stack AI-native freight platform serving mid-market shippers. YC alum. Angel investor in supply chain AI startups. Has deployed 12 AI agents in production.</p>
+          <div class="spk-card__foot">
+            <div class="spk-card__logos-row">
+              <img class="spk-card__logo spk-card__logo--nuvocargo" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab055bbc4d7d503a5b29e_nuvocargo-logo-forest.svg" alt="Nuvocargo">
+              <img class="spk-card__logo spk-card__logo--y-combinator" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69ebdb3bd7a60eb62c62c06b_ycombinator-ar21.svg" alt="Y Combinator">
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="spk-card">
+        <div class="spk-card__photo">
+          <img src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="Peter Hasenkamp">
+        </div>
+        <div class="spk-card__body">
+          <a href="https://www.linkedin.com/in/peterhasenkamp/" class="spk-card__social" target="_blank" rel="noopener" aria-label="Peter on LinkedIn">
+            <svg width="100%" height="100%" viewBox="0 0 20 20" fill="none"><path d="M4.98 3.5C4.98 4.605 4.09 5.5 3 5.5S1.02 4.605 1.02 3.5C1.02 2.395 1.91 1.5 3 1.5s1.98.895 1.98 2zM5 7H1v12h4V7zm6.3 0H7.35v12h3.95v-6.3c0-3.67 4.77-4 4.77 0V19H20v-7.67c0-6.17-7.06-5.94-8.7-2.9V7z" fill="currentColor"/></svg>
+          </a>
+          <div class="spk-card__meta">
+            <div class="spk-card__name-row">
+              <span class="spk-card__name">Peter Hasenkamp</span>
+              <span class="spk-card__pill">Panelist</span>
+            </div>
+            <p class="spk-card__title">Independent Supply Chain Advisor</p>
+          </div>
+          <p class="spk-card__bio">25+ years in automotive supply chain. One of the first five supply chain hires at Tesla in 2009, building purchasing from scratch. Spent 8 years at Lucid building the entire supply chain org through COVID, the chip crisis, and the Lucid Air launch.</p>
+          <div class="spk-card__foot">
+            <div class="spk-card__logos-row">
+              <img class="spk-card__logo spk-card__logo--tesla" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab055ed9e8cc77c64e13a_logo-tesla.svg" alt="Tesla">
+              <img class="spk-card__logo spk-card__logo--lucid" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69ebdb485e0655cb9d12c210_Lucid_Motors_logo.svg" alt="Lucid">
+              <img class="spk-card__logo spk-card__logo--ford" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69ebdb48838aa8c6a0f82a41_Ford_logo_flat.svg" alt="Ford">
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="spk-card">
+        <div class="spk-card__photo">
+          <img src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="Miles Mattson">
+        </div>
+        <div class="spk-card__body">
+          <a href="https://www.linkedin.com/in/miles-mattson-a1357925/" class="spk-card__social" target="_blank" rel="noopener" aria-label="Miles on LinkedIn">
+            <svg width="100%" height="100%" viewBox="0 0 20 20" fill="none"><path d="M4.98 3.5C4.98 4.605 4.09 5.5 3 5.5S1.02 4.605 1.02 3.5C1.02 2.395 1.91 1.5 3 1.5s1.98.895 1.98 2zM5 7H1v12h4V7zm6.3 0H7.35v12h3.95v-6.3c0-3.67 4.77-4 4.77 0V19H20v-7.67c0-6.17-7.06-5.94-8.7-2.9V7z" fill="currentColor"/></svg>
+          </a>
+          <div class="spk-card__meta">
+            <div class="spk-card__name-row">
+              <span class="spk-card__name">Miles Mattson</span>
+              <span class="spk-card__pill">Panelist</span>
+            </div>
+            <p class="spk-card__title">Partner, Transportation &amp; Logistics — BCG</p>
+          </div>
+          <p class="spk-card__bio">Advises 3PLs, freight brokers, and asset-based carriers on AI strategy, and advises private equity investors on AI opportunity and risk in logistics portfolio companies.</p>
+          <div class="spk-card__foot">
+            <div class="spk-card__logos-row">
+              <img class="spk-card__logo spk-card__logo--boston-consulting-group" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab05572d9816af5bef03b_logo-bcg.svg" alt="BCG">
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- KEY THEMES -->
+<section class="section themes-section" id="topics">
+  <div class="section__inner">
+    <div class="section__head">
+      <div class="eyebrow eyebrow--accent">Key themes</div>
+      <h2 class="section__title">Six things you'll walk away with.</h2>
+      <p class="section__lead">A compact sequence of six themes. The point is not breadth. It is to get to the decisions, tradeoffs, and patterns that matter now.</p>
+    </div>
+    <div class="themes-controls">
+      <button class="themes-controls__btn" id="themes-prev" aria-label="Previous theme">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="themes-controls__btn" id="themes-next" aria-label="Next theme">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <div class="themes-carousel-wrap">
+      <div class="themes-carousel" id="themes-carousel">
+
+        <article class="topic-card" style="--accent:var(--nv-green-4)">
+          <img class="topic-card__image" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab13fc556637bf4a8ed8c_excel%20(1).jpg" alt="">
+          <div class="topic-card__overlay"></div>
+          <div class="topic-card__content">
+            <div class="topic-card__tag">Status quo</div>
+            <h3 class="topic-card__title">See what's structurally broken — and why it persists</h3>
+            <p class="topic-card__body">Three persistent challenges Peter saw across Ford, Tesla &amp; Lucid — and why they've been structural for decades. Plus the mid-market reality: 15+ tools and no vendor accountable for outcomes.</p>
+          </div>
+        </article>
+
+        <article class="topic-card" style="--accent:var(--brand-light-blue)">
+          <img class="topic-card__image" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab13f9ef73b57a3c2ad06_ai.jpg" alt="">
+          <div class="topic-card__overlay"></div>
+          <div class="topic-card__content">
+            <div class="topic-card__tag">AI outlook</div>
+            <h3 class="topic-card__title">Know where AI already pays off — and where it doesn't</h3>
+            <p class="topic-card__body">Miles's feasibility framework for where AI is a no-brainer today versus where the biggest untapped value lives. The proven wins vs. the transformative bets still one or two cycles out.</p>
+          </div>
+        </article>
+
+        <article class="topic-card" style="--accent:var(--nv-green-4)">
+          <img class="topic-card__image" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab13f57a79dec760d9ec5_software-engineer%20(1).jpg" alt="">
+          <div class="topic-card__overlay"></div>
+          <div class="topic-card__content">
+            <div class="topic-card__tag">Nuvocargo thesis</div>
+            <h3 class="topic-card__title">See why a 15-tool stack caps your AI upside</h3>
+            <p class="topic-card__body">The Nuvocargo thesis on vertical integration: why the full potential of AI in freight requires one system controlling the workflow end-to-end — not another tile in a 15-tool stack.</p>
+          </div>
+        </article>
+
+        <article class="topic-card" style="--accent:var(--brand-salmon)">
+          <img class="topic-card__image" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab13f0a15d28ccbc7b487_team-tech-3%20(1).jpg" alt="">
+          <div class="topic-card__overlay"></div>
+          <div class="topic-card__content">
+            <div class="topic-card__tag">Strategy</div>
+            <h3 class="topic-card__title">Get a framework for build vs. buy in the AI era</h3>
+            <p class="topic-card__body">Tesla ripped out SAP six months before start of production. Lucid &amp; Ford went with vendors. What worked, what didn't, and where the line falls today for shippers, LSPs, and PE-backed portfolios.</p>
+          </div>
+        </article>
+
+        <article class="topic-card" style="--accent:var(--nv-green-4)">
+          <img class="topic-card__image" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab13f34a39e9e009b4438_supply-chain%20(1).jpg" alt="">
+          <div class="topic-card__overlay"></div>
+          <div class="topic-card__content">
+            <div class="topic-card__tag">Operator lens</div>
+            <h3 class="topic-card__title">Inherit 25 years of operator lessons from three automakers</h3>
+            <p class="topic-card__body">After 25 years wrestling with supply chain at three different automakers — what would Peter have wanted at Tesla when they ripped out SAP? At Lucid during COVID and the chip crisis? What gives him hope today?</p>
+          </div>
+        </article>
+
+        <article class="topic-card" style="--accent:var(--brand-light-blue)">
+          <img class="topic-card__image" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab13fb50b540758a02671_planning%20(1).jpg" alt="">
+          <div class="topic-card__overlay"></div>
+          <div class="topic-card__content">
+            <div class="topic-card__tag">Action item</div>
+            <h3 class="topic-card__title">Walk away with one action you can start Monday</h3>
+            <p class="topic-card__body">To close: each panelist gives the single most actionable recommendation a supply chain leader should take this quarter to move forward on AI. No theory. One thing you can start Monday.</p>
+          </div>
+        </article>
+
+      </div>
+      <div class="themes-pagination" id="themes-pagination">
+        <button class="themes-pagination__dot is-active" aria-label="Theme 1"></button>
+        <button class="themes-pagination__dot" aria-label="Theme 2"></button>
+        <button class="themes-pagination__dot" aria-label="Theme 3"></button>
+        <button class="themes-pagination__dot" aria-label="Theme 4"></button>
+        <button class="themes-pagination__dot" aria-label="Theme 5"></button>
+        <button class="themes-pagination__dot" aria-label="Theme 6"></button>
+      </div>
+    </div>
+    <div class="section__cta">
+      <a href="#video" class="nv-btn nv-btn--secondary nv-btn--lg">Watch the recording</a>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO + GATE -->
+<!--
+  SETUP:
+  1. Upload your recording to YouTube, copy the video ID (the part after ?v=)
+     and replace YOUR_YOUTUBE_VIDEO_ID in the <script> block at the bottom.
+  2. In HubSpot create a "Recording access" form with Email + Company fields.
+     Copy its form ID and replace HUBSPOT_RECORDING_FORM_ID below.
+     Portal ID 19949343 is already set.
+-->
+<section class="video-section" id="video">
+  <div class="section__inner">
+    <div class="section__head">
+      <div class="eyebrow eyebrow--accent">Watch the recording</div>
+      <h2 class="section__title">58 minutes of candid back-and-forth.</h2>
+      <p class="section__lead">An operator, a consultant, and a founder looking at the same question from three angles. No slide deck. No sales pitch.</p>
+    </div>
+    <div class="video-wrap" id="video-wrap">
+      <iframe id="yt-player" src="https://www.youtube.com/embed/mPGyyi5CBL8?enablejsapi=1&rel=0&modestbranding=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen></iframe>
+      <div class="video-gate is-hidden" id="video-gate">
+        <div class="gate-panel">
+          <button class="gate-close" id="gate-close" aria-label="Close">×</button>
+          <div id="gate-form-wrap">
+            <div class="gate-eyebrow">Watch the full recording</div>
+            <div class="gate-title">Keep watching.</div>
+            <p class="gate-lead">Enter your work email to continue. We'll also send you the full recording link.</p>
+            <div class="hs-form-html" data-region="na1" data-form-id="f418a7e7-6410-404a-bab6-16c1cc894702" data-portal-id="19949343"></div>
+          </div>
+          <div class="gate-thanks" id="gate-thanks">
+            <div class="gate-thanks__check">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <div class="gate-eyebrow">You're in</div>
+            <div class="gate-title" style="font-size:var(--text-3)">Enjoy the recording.</div>
+            <p class="gate-lead" style="margin-bottom:0">Check your inbox for the link too.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSCRIPT -->
+<section class="section transcript-section" id="transcript">
+  <div class="section__inner">
+    <div class="section__head">
+      <div class="eyebrow eyebrow--accent">Full transcript</div>
+      <h2 class="section__title">Read the full conversation.</h2>
+      <p class="section__lead">Every exchange, lightly edited for readability. Use the navigation to jump to any section.</p>
+    </div>
+    <!-- Audio player — replace AUDIO_FILE_URL with your exported .mp3 -->
+    <div class="audio-player" id="audio-player">
+      <audio id="webinar-audio" preload="none">
+        <source src="AUDIO_FILE_URL" type="audio/mpeg">
+      </audio>
+      <button class="audio-player__btn" id="audio-btn" aria-label="Play">
+        <svg viewBox="0 0 16 16" fill="currentColor"><polygon points="4,2 14,8 4,14"/></svg>
+      </button>
+      <div class="audio-player__meta">
+        <div class="audio-player__label">Listen to the full conversation</div>
+        <div class="audio-player__sub">58 min · AI in Supply Chain</div>
+      </div>
+      <div class="audio-player__scrubber" id="audio-scrubber" role="slider" aria-label="Audio progress">
+        <div class="audio-player__track">
+          <div class="audio-player__fill" id="audio-fill"></div>
+        </div>
+      </div>
+      <div class="audio-player__time"><span id="audio-cur">0:00</span> / <span id="audio-dur">58:21</span></div>
+    </div>
+
+    <div class="tx-layout">
+
+      <!-- TOC -->
+      <aside class="tx-toc">
+        <div class="tx-toc__label">Sections</div>
+        <ul class="tx-toc__list" id="toc-list">
+          <li class="tx-toc__item is-active"><a href="#tx-1"><span class="tx-toc__num">1</span>Introductions</a></li>
+          <li class="tx-toc__item"><a href="#tx-2"><span class="tx-toc__num">2</span>Status quo</a></li>
+          <li class="tx-toc__item"><a href="#tx-3"><span class="tx-toc__num">3</span>Culture &amp; innovation</a></li>
+          <li class="tx-toc__item"><a href="#tx-4"><span class="tx-toc__num">4</span>The future</a></li>
+          <li class="tx-toc__item"><a href="#tx-5"><span class="tx-toc__num">5</span>Build vs. buy</a></li>
+          <li class="tx-toc__item"><a href="#tx-6"><span class="tx-toc__num">6</span>Recommendations</a></li>
+        </ul>
+      </aside>
+
+      <!-- Transcript blocks -->
+      <div class="tx-blocks" id="tx-blocks">
+
+        <!-- ─── 1. INTRODUCTIONS ─── -->
+        <div class="tx-block" id="tx-1">
+          <div class="tx-block__hdr">
+            <div class="tx-block__badge">1</div>
+            <div>
+              <div class="tx-block__title">Introductions</div>
+              <div class="tx-block__sep"></div>
+              <div class="tx-block__time">0:00 – 4:50</div>
+            </div>
+          </div>
+          <div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Sorry for the few minutes delay for everyone. Thank you all for attending. We're very excited to welcome you to this webinar on AI in freight, AI investment and supply chain, and really today, the goal is for us to bring down to earth this very popular topic of deploying AI in freight and logistics. To do that, we have a conversation between myself and two incredible panelists that I'm honored have agreed to do this with me.</p><p>First, let me introduce Miles Mattson. Miles is a partner at BCG in their transportation and logistics practice. He helps really large and scaled freight businesses with AI and digital transformation, and he also helps private equity clients that own those companies with very similar efforts on AI and transformation. We think he has a very unique lens into what all the scaled players are trying to do with AI these days, and how they're thinking about it, and those players come to Miles and to BCG for help to think about this stuff.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="">
+                <span class="tx-turn__name">Miles</span>
+              </div>
+              <div class="tx-turn__text"><p>Yeah, very much look forward to the conversation today. Thanks for having me.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Thank you, Miles. We're also very lucky to have Peter Hasenkamp. Peter is a very seasoned supply chain executive with experience at top-tier automotive companies like Tesla, Lucid, and Ford, and he's been in the operator seat — the person on the shipper side that's making the decisions of what are the KPIs, what are the pain points, what are they thinking about when they think about technology. Technology's a tool for them, it's not the end-all, be-all, and we wanted Peter to bring that voice of the operator, of the shipper, to tell us what he's seen, what continues to be the same pain points that have been around the industry from all of his many, many years in the industry, at many companies. Some more technology-driven, some less. He's really seen it all.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="">
+                <span class="tx-turn__name">Peter</span>
+              </div>
+              <div class="tx-turn__text"><p>Well, thanks, Deepak. Nice to be here again.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>For those of you who don't know me, I'm Deepak, I'm the founder and CEO of Nuvocargo. Nuvocargo is an AI and logistics company that helps mid-market shippers — think manufacturers, distributors, retailers in North America — reduce their North America truckload freight spend, improve their service levels, simplify their tech stack, and just keep on the cutting edge of AI. We've been spending a lot of time deploying AI across our operations with shippers. We've analyzed over 100 companies in the space, so I'll try to chime in whenever it makes sense, but I'm going to be moderating the discussion.</p><p>We're going to try to break this up into three sections, then we'll have Q&amp;A at the end. First: the <strong>status quo</strong> — what continues to be true in freight as it relates to deploying technology and AI, what are the pain points. Second: the <strong>future</strong> — where is it going, what does that mean for PE firms, large-scale freight companies, startups. Third: <strong>build vs. buy</strong> — how should you think about buying third-party vendors versus building something in-house? Then we open for Q&amp;A.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─── 2. STATUS QUO ─── -->
+        <div class="tx-block" id="tx-2">
+          <div class="tx-block__hdr">
+            <div class="tx-block__badge">2</div>
+            <div>
+              <div class="tx-block__title">Status quo — what's still broken</div>
+              <div class="tx-block__sep"></div>
+              <div class="tx-block__time">4:50 – 18:00</div>
+            </div>
+          </div>
+          <div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>For the first section on the status quo and where things are today, Peter, I wanted to start with you, because I think that there's so much hype in AI that sometimes we forget how things are done, why they're done a certain way. If I got this right, you spent over 25 years across Ford, Tesla, Lucid, and so many other companies in the space — very different companies, very different stages, very different philosophies around technology as well. Can you just tell us, across these 25 years, what are the persistent technology and operational challenges that followed you from one company to the next, and maybe that you still think are relevant today for everyone that's dealing with trade and logistics?</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="">
+                <span class="tx-turn__name">Peter</span>
+              </div>
+              <div class="tx-turn__text"><p>Yeah, for sure, thanks for that. At Ford, you had very well-established systems — a company that had been operating for 100 years, largely with established partners, suppliers, and fairly stable supply chains when I was working there in the late 90s and early 2000s. Then Tesla and Lucid were very much setting everything up from scratch — establishing brand new supply chains, setting up warehouses, setting up freight relationships globally, and trying to do all that in a very compressed amount of time.</p><p>I think a lot of the challenges remain the same across those decades in terms of information flow, end-to-end visibility of your freight and of issues that come up. The landscape's changing certainly with these new tool sets — you're seeing a much accelerated information flow in some cases. A company like Ford is going to be grappling with a lot of those legacy systems: how can they implement new technology and AI effectively with them, can they link all those data sets, can they get those systems working smoothly together?</p><p>A startup company — whether it's a startup or even an established legacy company going into a new region — still has all those same challenges: managing the space, managing the communications, and building connections between different companies and different systems across the supply chain, from the corporate procurement functions down to the warehouse and also out to the various freight providers. We're still in an experimentation mode where people are still struggling with those implementation timelines. If you need to set up a new warehouse management system or new freight brokers, those configurations at the detailed information level take quite a bit of time to set up and architect.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Just to play that back to you — lengthy implementation timelines, visibility, managing all the different parties in the system, whether it's carriers and brokers, maybe the software vendors. And large companies: it is hard to get everyone coordinated and trained on new systems. These things just take time. Can you share one example of something you felt noticeably improved as it relates to technology in freight and logistics in your 25 years? Like one or two things that were very different from your last year versus your first year?</p></div>
+            </div>
+            <div class="tx-turn tx-turn--hl">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="">
+                <span class="tx-turn__name">Peter</span>
+              </div>
+              <div class="tx-turn__text"><p>I think the capability of getting data quickly and the expectation of turnaround has accelerated massively. In the early 2000s it would take 24 to 48 hours to get a piece of information on where a shipment is, or if you've got an exception or a problem. The time it takes for something to flag in the system and then chase it through to the actual freight broker and handler to find out what's going on — I think it was days, and now you're talking about hours or even minutes with some of the capabilities, once you have those systems architected and all that chain connected. The immediacy of information and your ability to make decisions in a much more accelerated fashion is definitely a huge advantage these days.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Moving to Miles — you're advising private equity firms and these large LSPs, the majority of large logistics service providers. From all your years working with these companies and where we are today, what are the consistent pain points your clients are trying to solve with technology? What is still broken today? Before we talk about where the future's going — what has that been for all these years, and what does it look like today?</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="">
+                <span class="tx-turn__name">Miles</span>
+              </div>
+              <div class="tx-turn__text"><p>Building on a few of the things that Peter had mentioned — having the right data and a consistent single source of truth in the supply chain continues to be a challenge. You often have a disjointed set of systems which can create unnecessary manual work. Another piece just in the full workflow and lifecycle of a shipment is managing exceptions — and just the fact that exceptions exist in the first place means that something wasn't predicted effectively, there was a gap there, and then actually going through and solving whatever problem came up, whether it's a delayed delivery or a stock out.</p><p>Visibility has improved. The speed at which you get feedback in terms of where something is has improved, absolutely. But moving from visibility to making the intervention to actually predicting in advance where those outages might exist, so you can prevent them from happening in the first place — that's still, to some extent, a pain point in uncharted territory that continuing to strengthen things like predictive modeling is going to be a real asset going forward.</p><p>And then when I think about making change and adopting these types of tools, I think we'll continue to see a change management component and challenge here. As we've seen with Anthropic and OpenAI launching consulting arms — there is this question of driving adoption as well, that even when the technology matures and becomes readily available, you're still going to need the people side to really fully bring to life the opportunity at stake.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Can you give us one level more of detail? For the audience to understand — a big logistics company or PE firm, they're hearing and reading about AI, and then they call you. What do they tell you? What do they ask for your help with? What is stopping them? I'd love to get behind the scenes of how some of these companies are trying to solve these problems with you and your company.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="">
+                <span class="tx-turn__name">Miles</span>
+              </div>
+              <div class="tx-turn__text"><p>There are probably a few different levels. From a private equity lens, even before you get into the adoption and change management component, some of the key questions are: A, is AI going to fundamentally disrupt or disintermediate my business? And B, assuming it's not, what opportunities exist to deploy it in the core workflow to keep these assets competitive and ahead of the competition? The risk and opportunity lens are generally the starting point of those conversations. And then the question of adoption is critical — on one hand you can deploy these tools and cross your fingers that organically the word will spread, and on the other hand, to what extent do you have to structurally make sure there's an understanding of how they create value and how workflows fundamentally need to be changed so you can truly realize the value that they hold?</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Freight companies — do they see more opportunity or more risk to their business with AI? If you could generally speak to that, I think that'd be interesting to the audience.</p></div>
+            </div>
+            <div class="tx-turn tx-turn--hl">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="">
+                <span class="tx-turn__name">Miles</span>
+              </div>
+              <div class="tx-turn__text"><p>Absolutely opportunity. There is a real hunger to apply these tools. There have been other cycles of innovation — from pencil and paper and email, applying API and EDI, other eras of innovation that reshaped workflows and productivity. There's a ton of energy and excitement around these tools, and I think it's just overall where the industry is going. We will see this just become the new standard. We are in the early days, but if we look back a year or two from now, I think it'll be heavy adoption across the landscape.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="">
+                <span class="tx-turn__name">Peter</span>
+              </div>
+              <div class="tx-turn__text"><p>I was just going to tag off of one thing you said, Miles. These tools are also so flexible that I've seen some instances where one employee's running one way with the tool and another employee's running a different way. I'm wondering if you also see concern from some of your clients around AI proliferation — trying to curtail how the tools are used so that you don't have people spinning up their own agents going somewhat wild in a direction the company maybe can't fully control or guide.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="">
+                <span class="tx-turn__name">Miles</span>
+              </div>
+              <div class="tx-turn__text"><p>We are still in that experimentation phase, and generally you want these tools to be tied to direct business outcomes — the number of carriers you can interact with per hour, or the number of touchpoints that are fully automated versus manual. In order to get that repeatability to drive those business outcomes, having the process discipline around how it's being used is important. On the other hand, given how new many of these tools are, there is a frontier still to be defined in terms of how they're used, and having the flexibility to experiment and figure out the right way to embed them in workflows to make them most valuable is still, to some extent, there's room to be defined. Employees should be able to experiment to figure out the best way to get value from them, and then deploy those learnings throughout the org.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="">
+                <span class="tx-turn__name">Peter</span>
+              </div>
+              <div class="tx-turn__text"><p>It's so easy now to create dashboards that everyone has their own — six different employees all in the same group with all their own dashboards, which can be great if they're doing it for something tailored to their business. But if it gets into a competition over what is the right metric, I'd always reinforce with my teams: focus on the K in KPI. What is the key performance indicator? I don't need to see 20 different charts, I need to see the three that are actually meaningful. That's where I can see some of this proliferation happening.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─── 3. CULTURE ─── -->
+        <div class="tx-block" id="tx-3">
+          <div class="tx-block__hdr">
+            <div class="tx-block__badge">3</div>
+            <div>
+              <div class="tx-block__title">Culture &amp; innovation — Ford vs. Tesla</div>
+              <div class="tx-block__sep"></div>
+              <div class="tx-block__time">18:00 – 31:11</div>
+            </div>
+          </div>
+          <div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Here's a question I wanted to ask before we start talking about the future. Something that is under-discussed about AI deployment is the culture of the company that's trying to deploy it. Everyone has now passed the hype phase of "the technology is amazing" and is now trying to make it work. That's why they work with Miles, that's why OpenAI and Anthropic started the deployment companies. Peter, you already alluded to things in your culture that might cause people to standardize or be willy-nilly, and Miles mentioned the importance of a culture of experimentation. Starting with Peter — in your experience working at such diverse companies, how do you think the culture of innovation sets companies up to do well or poorly going into this next era?</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="">
+                <span class="tx-turn__name">Peter</span>
+              </div>
+              <div class="tx-turn__text"><p>A company like Ford has a very structured approach. People have already figured out what those dashboards need to look like, they have processes in place, they have reports, they have structure, they have data systems set up. You're standing on the shoulders of giants — people have spent decades refining a lot of this stuff. The innovation isn't always as necessary to do the day-to-day job because you have a well-oiled machine functioning. The counter to that is you do end up stifling innovation sometimes, because people are used to operating in a very structured environment where they don't have to invent things from scratch very frequently. There's almost always a standard way of doing things.</p><p>In this environment when you've got this kind of innovation happening so quickly — and as Miles was saying, everyone's in an experimentation mode, so there isn't a best practice that's been established yet — in a big company like that, you need to be thoughtful about how you motivate people to experiment in-house without creating a lot of churn or noise.</p><p>At a company like Tesla or Lucid, experimentation and innovation is just a daily part of life because you're setting everything up from scratch, you're building the plane as you're flying it, which forces people to be innovative. Sometimes people who come from a structured background struggle with that environment because there are no best practices, there are no standard ways of doing things, and every time you ask where the bathroom is, you get an assignment to build a toilet. An innovative company can run, but they may run three steps forward and take two steps back because they ran the wrong direction, or they got tied up trying to decide which new software to experiment with or implement.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Very quickly — which of the two cultures do you think is better set up in the age of AI? The more structured one, or the extreme experimentation culture?</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="">
+                <span class="tx-turn__name">Peter</span>
+              </div>
+              <div class="tx-turn__text"><p>Ideally, you have a blend of both. Startups have a natural inclination — you have people who are comfortable with new things, so you're naturally going to lend toward adopting things faster, experimenting, especially in this current time when everything's a little nebulous still.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>I really liked what you said — you have to experiment, but then you have to lay some foundations, otherwise you're just innovating for innovation's sake and systems don't scale. Miles, what are you seeing from a culture of innovation standpoint with your customers, and how much is that playing a role in how quick they are to understand and actually deploy these tools?</p></div>
+            </div>
+            <div class="tx-turn tx-turn--hl">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="">
+                <span class="tx-turn__name">Miles</span>
+              </div>
+              <div class="tx-turn__text"><p>Broadly, there is an embrace of AI and a strong willingness to look for ways to adopt it throughout the business, both from the investor lens and the company lens. If we had had this conversation six months ago, there might have been more dispersion. But where we are now, the cynicism or the uncertainty has gone away and been replaced with a lot of excitement — and a broader awareness and perspective that these are going to be mission-critical to creating great value in the business, mission-critical to staying competitive, because these other competitors have come out and very visibly talked about what they're doing and what their capabilities are.</p><p>My clients are generally all in and just trying to figure out how. I don't necessarily see cultural components holding back that broader push. There are components around governance and ways of working that still need to be ironed out. But overall I think we're at a point of broad industry-wide recognition and comfort that this is the direction of travel. You need to get on the train — no pun intended.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>You said there was dispersion six months ago — so there's been some kind of acceleration or widespread acceptance happening in an increasing way in a matter of months. Is that fair to say?</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="">
+                <span class="tx-turn__name">Miles</span>
+              </div>
+              <div class="tx-turn__text"><p>Yeah, I think so, just because you're seeing real value being delivered and players with solutions out there that are helping companies overcome some of these core pain points. It's gone from a place of maybe being a little more uncertain to "hey, this is happening, should we do this?" — and the question now becomes more "how?" and "by what path?" and "how do we prioritize?" Because none of this technology is inexpensive, and demand is outstripping supply — so it's more a question of how you optimize across impact, speed, and cost based on your business objectives, as opposed to "this is where the industry is going," which I think everyone more or less believes at this point.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─── 4. THE FUTURE ─── -->
+        <div class="tx-block" id="tx-4">
+          <div class="tx-block__hdr">
+            <div class="tx-block__badge">4</div>
+            <div>
+              <div class="tx-block__title">The future — AI use cases with real ROI</div>
+              <div class="tx-block__sep"></div>
+              <div class="tx-block__time">31:11 – 44:05</div>
+            </div>
+          </div>
+          <div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Just due to time, I'm going to leave ten minutes for Q&amp;A instead of fifteen. Miles, I want you to think of one example where AI is proving its value — it could be generalized, but the audience keeps asking: where is the ROI clear enough that I can deploy it and people are actually seeing the dollar savings? And Peter, since you're no longer in that operator seat but you were there at these companies — with everything you know about AI, what is your hypothesis of one big, exciting thing that you believe will change with AI? I'll share my perspective first and then come back to you both.</p><p>What Nuvocargo is seeing — we've spoken with over 100 AI startups in freight and logistics, including companies that are two people and in a year are worth hundreds of millions of dollars. We've seen some get adoption, lose adoption. We've been deploying: we have over 12 AI agents in production in our platform, we acquired a business and transformed it. I think AI is extremely real in every part of the business. We've seen an acceleration in how our engineering teams are shipping product — with the same size team, we have three to four times the output. Even if I had a team three times the size, due to coordination overhead, it's not clear we would be moving as fast as we are now. That's exponential value you can put a dollar amount on.</p><p>Some use cases in freight where we're clearly seeing ROI: email and voice for scheduling appointments at pick-up and drop-off facilities; voice AI negotiations with carriers; parsing documents in these endless email threads — for cross-border shipments or just generally being able to make sense of them. Everyone used to talk about everything being spread out in legacy systems — how do I make sense of it? One way we found is put an AI agent on these email threads that knows when to parse documents and share them in a system of record like our platform NuvOS, and can move things along. That was really difficult before and is pretty inexpensive now if you know how to deploy it.</p></div>
+            </div>
+            <div class="tx-turn tx-turn--hl">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="">
+                <span class="tx-turn__name">Peter</span>
+              </div>
+              <div class="tx-turn__text"><p>I'll build a little bit off of what you talked about, Deepak, on the agentic side, because I'm really starting to see the potential there. Take an arduous task like setting up EDI communications with your freight vendors and suppliers to manage forecasting and ordering on a weekly basis when you're setting up a new factory. If you have to set up one hundred new EDI partners, that can take six to nine months. The work is not terribly complicated or difficult — it is primarily just a slow process of getting people to talk to each other, getting the communication to happen, doing the system compatibility testing, establishing communication frameworks and protocols. If you are able to have an agent on each side that can do that — deal with the different protocols between companies and some of those complexities — I bet you could reduce that to a day. That's an order-of-magnitude improvement that's tailor-made for computers talking to each other, but the computers have to have that sophistication of an agent to deal with the different protocols and complexities.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>We've seen the speed of integration with different tools — market pricing data, carrier identity, or even these EDI platforms to get tenders from shippers — getting faster. There are also aggregators that help with that. A few years ago our engineering team would be like, "this industry is so hard, the amount of integrations to have, the data work — it's this insurmountable Mount Everest-like task." It doesn't feel that way anymore, in large part thanks to AI. Miles, what's your favorite use case with real dollars, real ROI? And what are you most excited about for the future with AI applied in freight?</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="">
+                <span class="tx-turn__name">Miles</span>
+              </div>
+              <div class="tx-turn__text"><p>In terms of a recent use case I find interesting — what would fall under management of unstructured data. If you think about interacting with carriers, you've got phone calls, text messages, maybe some GPS pings, but basically a pretty fragmented picture depending on what capability the carrier has. The ability to take that unstructured data and make faster sense of it for track-and-trace, for processing bids across different carriers, for finding a carrier that can manage a certain load — a lot of that can be email, text, phone call. The ability to manage across that unstructured data, to take out a lot of the brute-force work required to pull that together, to create a much more seamless experience within the freight landscape, as well as taking out the friction and the cost associated with that — it's not the fanciest use case, but I like examples that are just the grunt work of doing and executing the task at hand, and where AI can fundamentally change the workflow entirely to make it much more seamless. And I agree with your comment about carrier negotiation — also a very exciting one. Go for it with the description.</p></div>
+            </div>
+            <div class="tx-turn tx-turn--hl">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>What I've been most excited about and most impressed by is seeing agents and humans collaborate on the same system in a collaborative way — that's how NuvOS works. I can see, for any given shipment, if I'm a carrier sales rep or a customer ops rep: the agent is scheduling an appointment, they're done now, it moves to the next step. Or: the agent got us ten bids, screened for compliance, negotiated the price down, but there's a pass-fail score — for whatever reason it failed the compliance check, so a human steps in.</p><p>The role of people in freight is becoming more strategic, less grunt work, less menial work, more strategically moving the dials. We're finally reaching that promise that people talked about when I started the company seven years ago: "we just want to do exception management, we want the system to do a lot of the work, and we just step in for exceptions." We're finally seeing a glimpse of that because of agents and humans collaborating together.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─── 5. BUILD VS. BUY ─── -->
+        <div class="tx-block" id="tx-5">
+          <div class="tx-block__hdr">
+            <div class="tx-block__badge">5</div>
+            <div>
+              <div class="tx-block__title">Build vs. buy — the Tesla SAP story</div>
+              <div class="tx-block__sep"></div>
+              <div class="tx-block__time">44:05 – 54:00</div>
+            </div>
+          </div>
+          <div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>The role of people in freight becoming more strategic is exactly what you were describing, Miles — and that's the real transformation we're seeing. Anyways, I want to leave some time for questions, so the last topic — we'll try to cap it at three to five minutes. A lot of folks asked about build versus buying.</p><p>Two questions for both of you. If you're someone running a large business with freight and logistics as a cost line item — or maybe you are a freight and logistics business — what would you prioritize next if you've just barely gotten started on AI strategy? And how would you think about building in-house versus buying off-the-shelf or working with a third party? Let's start with you, Miles, since this is what BCG does for a living.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="">
+                <span class="tx-turn__name">Miles</span>
+              </div>
+              <div class="tx-turn__text"><p>It is a critical question, and a challenging one in this environment, because even the buy question is not straightforward — the tools are changing so quickly. If you just look at the model races, six months ago who was in the lead versus who might be in the lead now versus six months from now? It's uncertain because things are changing so quickly. There will always be a question given the pace of this environment about which vendors to go with, and whether you want to put all your eggs in one basket or hedge for the fact that it's uncertain who and what will win and what tools will emerge as most impactful.</p><p>With all that said, I think it's okay if the strategy evolves and changes over time — that's to be expected. AI is changing so rapidly that you don't have to make a decision now and stick with it. If the desire is to quickly have a tool you can experiment with and create value, off-the-shelf makes sense. But there's a lot of desire to build the muscle in-house, and that might be something transitioned to over time.</p><p>The key factors: speed of how quickly you can deploy, cost of any solution, quality of the solution, and the level of comfort sharing data with a third party — some may feel this is proprietary information and sharing externally gives away competitive advantage. Cost in itself is very nuanced: there is the cost of an off-the-shelf tool, but build has software development costs, token costs — all of that needs to be incorporated into the calculus.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Peter, I want you to tell the story you told us about Tesla — about SAP. What's your perspective on build versus buy for logistics technology, given what you lived through?</p></div>
+            </div>
+            <div class="tx-turn tx-turn--hl">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="">
+                <span class="tx-turn__name">Peter</span>
+              </div>
+              <div class="tx-turn__text"><p>Tesla started out with SAP as the primary ERP system. But as the company started getting into production, Elon's focus on vertical integration — which applies to factory and manufacturing as well as to software systems — meant they felt they needed to build their own tailor-made ERP system. That took years and tens of billions of dollars and hundreds of people full-time to do. A very painful process. Was it worth it? In 2012, during the throes of launching a new factory, a new product, a new supply chain — I would have said no. Ten years later, the answer is probably different, because Tesla now has an ERP system configured exactly how they want it, and any changes they need to make, they can modify on their own.</p><p>How I'd relate that to today: <strong>prioritize flexibility.</strong> The landscape is moving so quickly that the vendor you buy from today may be second-rate or may not even exist in six months. Position yourself for as much flexibility as possible — having enough build capabilities in-house to do your data integration and business analytics. Then look for the highest-impact use cases externally, and what gives you the most flexibility to pivot and adjust as the market moves. Because this is going to be a moving beast.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Nuvocargo is unique — we're a freight and logistics company but also a Silicon Valley startup with our own applied AI team, R&amp;D, EngData. We've thought a lot about build versus buy. There have been moments where we decided to buy: someone especially good at voice AI trained for freight and logistics, someone exceptional at document AI processing. But the equation of building in-house is getting easier if your company has strong AI DNA — if your teams are playing with these tools day in, day out.</p><p>For very tech-forward companies, you're going to continue to buy where there's unique and proprietary data in those third parties. But if your engineering and R&amp;D team is strong enough, things that aren't unique proprietary data — you can build those faster and faster in-house. If you're a shipper without that DNA in-house, I think it's smart to find vendors that keep you model-agnostic and flexible — products built so it doesn't matter if OpenAI or Anthropic are neck-and-neck, because they've built things that allow you to switch in a flexible way.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─── 6. RECOMMENDATIONS ─── -->
+        <div class="tx-block" id="tx-6">
+          <div class="tx-block__hdr">
+            <div class="tx-block__badge">6</div>
+            <div>
+              <div class="tx-block__title">Closing recommendations — what to do Monday</div>
+              <div class="tx-block__sep"></div>
+              <div class="tx-block__time">54:00 – 58:45</div>
+            </div>
+          </div>
+          <div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>We only have about three minutes, so I'm going to stop here on build versus buy — I could share more. I think we're only going to have time for one final question. For the audience thinking about deploying AI in freight: what's one thing you'd recommend they do this week, if they're in an executive or senior seat? What could they do so that in a few weeks or months they actually have some impact to show for it to their C-suite or bottom line? I'll give you each one minute so we respect everyone's time. We'll start with Peter, then Miles.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="">
+                <span class="tx-turn__name">Peter</span>
+              </div>
+              <div class="tx-turn__text"><p>AI offers such a huge spectrum of applications that sometimes people feel paralyzed to even start. What I've seen help is if a leadership team can give departments or groups specific tasks — "Hey, try AI on this," or "see what you can do in this area" — some guidance, some targeted assignments to spur people to experiment and start the adoption process. Give them a little bit of direction. Without it, people are often just a little bit paralyzed.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="">
+                <span class="tx-turn__name">Miles</span>
+              </div>
+              <div class="tx-turn__text"><p>First off, Peter, I really like that, completely agree. And I would add: go through the process of working across the organization — from C-suite down to frontline operators — and collecting the use cases. What are the key ones? Then try to get a sense of relative value and ease of applying AI to each, whether building internal or sourcing externally. Really get a sense of the full landscape and full potential through AI. Drive that prioritization exercise. Then help translate that into a roadmap and a strategy. And from there, make sure you're keeping change management in mind — not just the tools themselves — enabling experimentation, collecting voice across the organization on where AI may hold value, and using that as your starting point.</p></div>
+            </div>
+            <div class="tx-turn tx-turn--hl">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>A tip I don't see people recommend enough from the startup world: there's a ton of AI startups getting crazily funded. They are all hungry to not just offer you an off-the-shelf tool — they'll do the forward-deployed engineering, which is a fancy term for shadowing your workflows, doing the manual work, sitting with your teams. I have seen how that can spark a cultural transformation and a renaissance with AI in a company. Find more startups. Offer to be a quick decision maker. Sign up for a pilot, or work with the companies that seem interesting in your space. The startup wants traction and customers; you probably want a cheap way to experiment with what works. If they're small enough, they will hop on the phone with you that day and structure something that is low cost, and you'll start learning. That would be my tip that I don't see enough people recommend.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>We're one minute over. Miles and Peter, thank you so much for the time. We could go much, much longer. If any of you are interested in asking more questions, you can email us at deepak@nuvocargo.com or our marketing team as well — we're happy to answer any further questions. This will be available as a recording — we'll send it out to all of you who registered. Thank you all so much for the time.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab067a2a5c4b8e8a32ba9_1517696242051.jpg" alt="">
+                <span class="tx-turn__name">Peter</span>
+              </div>
+              <div class="tx-turn__text"><p>Thanks so much, Deepak.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab0671aeea2f41983d7e2_1764123917774.jpg" alt="">
+                <span class="tx-turn__name">Miles</span>
+              </div>
+              <div class="tx-turn__text"><p>Thanks for having us.</p></div>
+            </div>
+            <div class="tx-turn">
+              <div class="tx-turn__who">
+                <img class="tx-turn__avatar" src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/690109a4be787a3f1041014e_Deepak%2Bheadshot%2Bhigh%2Bres.webp" alt="">
+                <span class="tx-turn__name">Deepak</span>
+              </div>
+              <div class="tx-turn__text"><p>Of course. Thank you guys. Bye.</p></div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /tx-blocks -->
+    </div><!-- /tx-layout -->
+  </div>
+</section>
+
+<!-- CLOSING CTA -->
+<section class="closing">
+  <div class="closing__inner">
+    <div class="closing__content">
+      <div class="eyebrow eyebrow--light">Next step</div>
+      <h2 class="closing__title">See how Nuvocargo puts this into practice.</h2>
+      <p class="closing__lead">We've deployed 12 AI agents in production with mid-market shippers. If you're thinking about AI in your freight operations, we're happy to share what we've learned — no slide deck required.</p>
+    </div>
+    <div class="closing__actions">
+      <a href="https://www.nuvocargo.com/ai-demo-request?utm_source=webinar&utm_medium=recording&utm_campaign=ai-in-supply-chain-2026&utm_content=talk-to-us" class="nv-btn nv-btn--secondary nv-btn--lg" target="_blank" rel="noopener">Talk to us</a>
+      <a href="https://www.nuvocargo.com" class="nv-btn nv-btn--ghost-light nv-btn--lg" target="_blank" rel="noopener">Learn about Nuvocargo</a>
+    </div>
+    <p class="closing__micro">Free conversation · No commitment</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <img src="https://cdn.prod.website-files.com/672b98a5322fc28efacdc804/69eab055bbc4d7d503a5b29e_nuvocargo-logo-forest.svg" alt="Nuvocargo">
+    </div>
+    <div class="footer__meta">
+      <span>© 2026 Nuvocargo Inc.</span>
+      <span>AI in Supply Chain · May 14, 2026</span>
+      <a href="mailto:events@nuvocargo.com">events@nuvocargo.com</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ── SCRIPTS ── -->
+<script>
+/* ─── CONFIG: replace both values before publishing ─── */
+var YT_VIDEO_ID     = 'mPGyyi5CBL8';
+var GATE_AT_SECONDS = 15;
+
+/* ─── Gate + Video (direct iframe + postMessage — no IFrame API needed) ─── */
+var GATE_KEY = 'nv_rec_2026_unlocked';
+var gateTriggered = localStorage.getItem(GATE_KEY) === '1';
+var playTime = 0, playStart = null, playInterval = null;
+
+// Hide gate immediately if already unlocked
+if (gateTriggered) {
+  var _g = document.getElementById('video-gate');
+  if (_g) _g.style.display = 'none';
+}
+
+// Close button
+var _closeBtn = document.getElementById('gate-close');
+if (_closeBtn) _closeBtn.addEventListener('click', unlockVideo);
+
+function ytCmd(fn) {
+  var iframe = document.getElementById('yt-player');
+  if (iframe && iframe.contentWindow) {
+    iframe.contentWindow.postMessage('{"event":"command","func":"' + fn + '","args":""}', '*');
+  }
+}
+
+function showGate() {
+  ytCmd('pauseVideo');
+  var wrap = document.getElementById('video-wrap');
+  var gate = document.getElementById('video-gate');
+  if (wrap) wrap.classList.add('is-gated');
+  if (gate) gate.classList.remove('is-hidden');
+}
+
+function unlockVideo() {
+  localStorage.setItem(GATE_KEY, '1');
+  gateTriggered = true;
+  var fw = document.getElementById('gate-form-wrap');
+  var gt = document.getElementById('gate-thanks');
+  if (fw) fw.style.display = 'none';
+  if (gt) gt.classList.add('is-visible');
+  var wrap = document.getElementById('video-wrap');
+  if (wrap) wrap.classList.remove('is-gated');
+  ytCmd('playVideo');
+  setTimeout(function() {
+    var gate = document.getElementById('video-gate');
+    if (gate) gate.classList.add('is-hidden');
+  }, 1500);
+}
+
+// Listen to YouTube iframe postMessage events + HubSpot form
+window.addEventListener('message', function(e) {
+  // HubSpot form submitted
+  if (e.data && e.data.type === 'hsFormCallback' && e.data.eventName === 'onFormSubmitted') {
+    unlockVideo();
+    return;
+  }
+  // YouTube state changes (requires enablejsapi=1 on iframe src)
+  if (typeof e.data !== 'string') return;
+  try {
+    var d = JSON.parse(e.data);
+    if (d.event === 'onStateChange') {
+      if (d.info === 1) { // playing
+        if (!playStart) playStart = Date.now();
+        if (!playInterval) {
+          playInterval = setInterval(function() {
+            if (!playStart || gateTriggered) return;
+            var elapsed = playTime + (Date.now() - playStart) / 1000;
+            if (elapsed >= GATE_AT_SECONDS) {
+              gateTriggered = true;
+              clearInterval(playInterval);
+              playTime += (Date.now() - playStart) / 1000;
+              playStart = null;
+              showGate();
+            }
+          }, 250);
+        }
+      } else { // paused / ended
+        if (playStart) { playTime += (Date.now() - playStart) / 1000; playStart = null; }
+        clearInterval(playInterval); playInterval = null;
+      }
+    }
+  } catch(err) {}
+});
+
+/* ─── Globe — lazy-load Three.js only when hero is visible ─── */
+(function() {
+  var stage = document.getElementById('globe-stage');
+  if (!stage) return;
+  var loaded = false;
+  function loadGlobe() {
+    if (loaded) return;
+    loaded = true;
+    if (window.THREE) { initGlobe(); return; }
+    var s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+    s.onload = initGlobe;
+    document.head.appendChild(s);
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(entries, obs) {
+      if (entries[0].isIntersecting) { obs.disconnect(); loadGlobe(); }
+    }, { rootMargin: '200px' }).observe(stage);
+  } else { loadGlobe(); }
+})();
+
+function initGlobe() {
+  var stage  = document.getElementById('globe-stage');
+  var canvas = document.getElementById('globe-canvas');
+  if (!stage || !canvas || !window.THREE) return;
+
+  var THREE = window.THREE;
+  var GREEN_HEX        = 0x2C7452;
+  var SURFACE_LINE_HEX = 0x99948f;
+  var SURFACE_NODE_HEX = 0x65605b;
+
+  var scene    = new THREE.Scene();
+  var camera   = new THREE.PerspectiveCamera(35, 1, 0.1, 100);
+  camera.position.z = 7.6;
+
+  var renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setClearColor(0x000000, 0);
+
+  var globeGroup = new THREE.Group();
+  scene.add(globeGroup);
+
+  var R = 2;
+  var baseGeo = new THREE.IcosahedronGeometry(R, 1);
+  var posAttr  = baseGeo.attributes.position;
+
+  var vertices = [], vertexIndex = {};
+  for (var i = 0; i < posAttr.count; i++) {
+    var x = posAttr.getX(i), y = posAttr.getY(i), z = posAttr.getZ(i);
+    var key = x.toFixed(3)+','+y.toFixed(3)+','+z.toFixed(3);
+    if (vertexIndex[key] === undefined) { vertexIndex[key] = vertices.length; vertices.push(new THREE.Vector3(x,y,z)); }
+  }
+  var edgeSet = new Set(), edges = [];
+  for (var i = 0; i < posAttr.count; i += 3) {
+    var trio = [0,1,2].map(function(o){ var idx=i+o, xx=posAttr.getX(idx), yy=posAttr.getY(idx), zz=posAttr.getZ(idx); return vertexIndex[xx.toFixed(3)+','+yy.toFixed(3)+','+zz.toFixed(3)]; });
+    [[trio[0],trio[1]],[trio[1],trio[2]],[trio[2],trio[0]]].forEach(function(pair){ var a=pair[0],b=pair[1],k=a<b?a+'-'+b:b+'-'+a; if(!edgeSet.has(k)){edgeSet.add(k);edges.push([a,b]);} });
+  }
+
+  function slerpPoint(a,b,t){ var r=a.length(),d=a.dot(b)/(r*r),omega=Math.acos(Math.max(-1,Math.min(1,d))),sinO=Math.sin(omega); if(sinO<1e-4)return a.clone().lerp(b,t); var w1=Math.sin((1-t)*omega)/sinO,w2=Math.sin(t*omega)/sinO; return new THREE.Vector3(a.x*w1+b.x*w2,a.y*w1+b.y*w2,a.z*w1+b.z*w2); }
+
+  var ARC_SEGMENTS=14, arcPoints=[];
+  edges.forEach(function(e){ var a=vertices[e[0]],b=vertices[e[1]],prev=a.clone(); for(var s=1;s<=ARC_SEGMENTS;s++){var p=slerpPoint(a,b,s/ARC_SEGMENTS);arcPoints.push(prev.x,prev.y,prev.z,p.x,p.y,p.z);prev=p;} });
+  var arcGeo=new THREE.BufferGeometry(); arcGeo.setAttribute('position',new THREE.Float32BufferAttribute(arcPoints,3));
+  var arcMat=new THREE.ShaderMaterial({uniforms:{uColor:{value:new THREE.Color(SURFACE_LINE_HEX)},uFrontOpacity:{value:.78},uBackOpacity:{value:.24},uNearDepth:{value:8},uFarDepth:{value:12}},vertexShader:'varying float vDepth;void main(){vec4 mv=modelViewMatrix*vec4(position,1.0);vDepth=-mv.z;gl_Position=projectionMatrix*mv;}',fragmentShader:'varying float vDepth;uniform vec3 uColor;uniform float uFrontOpacity,uBackOpacity,uNearDepth,uFarDepth;void main(){float t=smoothstep(uFarDepth,uNearDepth,vDepth);float op=mix(uBackOpacity,uFrontOpacity,t);gl_FragColor=vec4(uColor,op);}',transparent:true,depthWrite:false});
+  globeGroup.add(new THREE.LineSegments(arcGeo,arcMat));
+
+  var nodeGeo=new THREE.SphereGeometry(.022,10,10), surfaceCol=new THREE.Color(SURFACE_NODE_HEX), brightGreen=new THREE.Color(GREEN_HEX).lerp(new THREE.Color(0xffffff),.18);
+  var tmpVec=new THREE.Vector3();
+  var nodes=vertices.map(function(v){ var mat=new THREE.MeshBasicMaterial({color:surfaceCol.clone(),transparent:true,opacity:.34,depthWrite:false}),mesh=new THREE.Mesh(nodeGeo,mat); mesh.position.copy(v); globeGroup.add(mesh); return{mesh:mesh,mat:mat,baseDir:v.clone().normalize()}; });
+
+  var THINKER_COUNT=7;
+  function newThinker(){return{nodeIdx:Math.floor(Math.random()*vertices.length),progress:0,duration:1.2+Math.random()*2.2};}
+  var thinkers=Array.from({length:THINKER_COUNT},function(){var th=newThinker();th.progress=Math.random();return th;});
+
+  var BEAM_COUNT=10,BEAM_SEG=24;
+  var beamMat=new THREE.ShaderMaterial({uniforms:{uColor:{value:new THREE.Color(GREEN_HEX)},uFrontFactor:{value:1},uBackFactor:{value:.25},uNearDepth:{value:8},uFarDepth:{value:12}},vertexShader:'attribute float trailPos;varying float vTrail,vDepth;void main(){vTrail=trailPos;vec4 mv=modelViewMatrix*vec4(position,1.0);vDepth=-mv.z;gl_Position=projectionMatrix*mv;}',fragmentShader:'varying float vTrail,vDepth;uniform vec3 uColor;uniform float uFrontFactor,uBackFactor,uNearDepth,uFarDepth;void main(){float trailAlpha=pow(vTrail,1.4);float dT=smoothstep(uFarDepth,uNearDepth,vDepth);float dOp=mix(uBackFactor,uFrontFactor,dT);gl_FragColor=vec4(uColor,trailAlpha*dOp);}',transparent:true,depthWrite:false,blending:THREE.AdditiveBlending});
+
+  function resetBeam(beam,stagger){beam.edgeIdx=Math.floor(Math.random()*edges.length);beam.headT=stagger?Math.random():0;beam.speed=.45+Math.random()*.55;beam.tailLength=.28+Math.random()*.22;}
+  function makeBeam(){var geo=new THREE.BufferGeometry(),pos=new Float32Array(BEAM_SEG*3),tr=new Float32Array(BEAM_SEG);for(var i=0;i<BEAM_SEG;i++)tr[i]=i/(BEAM_SEG-1);geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setAttribute('trailPos',new THREE.Float32BufferAttribute(tr,1));var line=new THREE.Line(geo,beamMat);globeGroup.add(line);var beam={geo:geo,line:line};resetBeam(beam,true);return beam;}
+  function updateBeam(beam,dt){beam.headT+=beam.speed*dt;if(beam.headT>1+beam.tailLength){resetBeam(beam,false);return;}var e=edges[beam.edgeIdx],a=vertices[e[0]],b=vertices[e[1]],pos=beam.geo.attributes.position.array;for(var i=0;i<BEAM_SEG;i++){var frac=i/(BEAM_SEG-1),sT=Math.max(0,Math.min(1,beam.headT-(1-frac)*beam.tailLength)),p=slerpPoint(a,b,sT);pos[i*3]=p.x;pos[i*3+1]=p.y;pos[i*3+2]=p.z;}beam.geo.attributes.position.needsUpdate=true;}
+  var beams=Array.from({length:BEAM_COUNT},makeBeam);
+
+  var fieldCount=160,fieldPos=new Float32Array(fieldCount*3);
+  for(var i=0;i<fieldCount;i++){var r=3.4+Math.random()*3.5,th=Math.acos(2*Math.random()-1),ph=Math.random()*Math.PI*2;fieldPos[i*3]=r*Math.sin(th)*Math.cos(ph);fieldPos[i*3+1]=r*Math.sin(th)*Math.sin(ph);fieldPos[i*3+2]=r*Math.cos(th);}
+  var fGeo=new THREE.BufferGeometry();fGeo.setAttribute('position',new THREE.Float32BufferAttribute(fieldPos,3));
+  var field=new THREE.Points(fGeo,new THREE.PointsMaterial({color:0x99948f,size:.045,transparent:true,opacity:.35,depthWrite:false}));
+  scene.add(field);
+
+  var t=0,lastTime=performance.now(),curRX=0,curRY=0,targetRX=0,targetRY=0;
+
+  function resize(){var w=stage.clientWidth||600,h=stage.clientHeight||600;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();}
+  resize();
+  window.addEventListener('resize',resize,{passive:true});
+  window.addEventListener('mousemove',function(e){targetRX=(e.clientY/window.innerHeight-.5)*.6;targetRY=(e.clientX/window.innerWidth-.5)*.8;},{passive:true});
+
+  var animId;
+  (function animate(){
+    animId=requestAnimationFrame(animate);
+    var now=performance.now(),dt=Math.min(.05,(now-lastTime)/1000);lastTime=now;
+    t+=dt*.085;
+    curRX+=(targetRX-curRX)*.025;curRY+=(targetRY-curRY)*.025;
+    globeGroup.rotation.y=t+curRY;globeGroup.rotation.x=curRX+Math.sin(t*.32)*.035;
+    field.rotation.y=-t*.12;field.rotation.x=t*.05;
+    var intensities=new Array(vertices.length).fill(0);
+    thinkers.forEach(function(th){th.progress+=dt/th.duration;if(th.progress>=1){var nt=newThinker();th.nodeIdx=nt.nodeIdx;th.progress=0;th.duration=nt.duration;}var env=Math.sin(th.progress*Math.PI);if(env>intensities[th.nodeIdx])intensities[th.nodeIdx]=env;});
+    nodes.forEach(function(n,i){var intensity=intensities[i];tmpVec.copy(n.baseDir).applyQuaternion(globeGroup.quaternion);var frontness=(tmpVec.z+1)*.5,depthMul=.22+.78*frontness;n.mat.color.copy(surfaceCol).lerp(brightGreen,intensity);n.mat.opacity=(.34+.76*intensity)*depthMul;n.mesh.scale.setScalar(.9+1*intensity);});
+    beams.forEach(function(b){updateBeam(b,dt);});
+    renderer.render(scene,camera);
+  })();
+})();
+
+/* ─── Themes carousel ─── */
+(function() {
+  var carousel = document.getElementById('themes-carousel');
+  var dots     = document.querySelectorAll('#themes-pagination .themes-pagination__dot');
+  var prev     = document.getElementById('themes-prev');
+  var next     = document.getElementById('themes-next');
+  if (!carousel) return;
+
+  var active = 0;
+  var cards  = carousel.querySelectorAll('.topic-card');
+  var total  = cards.length;
+
+  function scrollTo(index) {
+    active = Math.max(0, Math.min(total - 1, index));
+    var card = cards[active];
+    if (card) card.scrollIntoView({ behavior: 'smooth', inline: 'start', block: 'nearest' });
+    dots.forEach(function(d, i) { d.classList.toggle('is-active', i === active); });
+  }
+
+  prev.addEventListener('click', function() { scrollTo(active - 1); });
+  next.addEventListener('click', function() { scrollTo(active + 1); });
+  dots.forEach(function(d, i) { d.addEventListener('click', function() { scrollTo(i); }); });
+
+  carousel.addEventListener('scroll', function() {
+    var closest = 0, minDist = Infinity;
+    cards.forEach(function(c, i) {
+      var dist = Math.abs(c.offsetLeft - carousel.scrollLeft);
+      if (dist < minDist) { minDist = dist; closest = i; }
+    });
+    if (closest !== active) {
+      active = closest;
+      dots.forEach(function(d, i) { d.classList.toggle('is-active', i === active); });
+    }
+  }, { passive: true });
+})();
+
+/* ─── Audio player ─── */
+(function() {
+  var audio    = document.getElementById('webinar-audio');
+  var btn      = document.getElementById('audio-btn');
+  var fill     = document.getElementById('audio-fill');
+  var curEl    = document.getElementById('audio-cur');
+  var durEl    = document.getElementById('audio-dur');
+  var scrubber = document.getElementById('audio-scrubber');
+  if (!audio || !btn) return;
+
+  var PLAY_ICON  = '<svg viewBox="0 0 16 16" fill="currentColor"><polygon points="4,2 14,8 4,14"/></svg>';
+  var PAUSE_ICON = '<svg viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="4" height="12" rx="1"/><rect x="9" y="2" width="4" height="12" rx="1"/></svg>';
+
+  function fmt(s) {
+    if (!s || isNaN(s)) return '0:00';
+    var m = Math.floor(s / 60), sec = Math.floor(s % 60);
+    return m + ':' + (sec < 10 ? '0' : '') + sec;
+  }
+
+  btn.addEventListener('click', function() {
+    if (audio.paused) { audio.play(); } else { audio.pause(); }
+  });
+
+  audio.addEventListener('play', function() {
+    btn.innerHTML = PAUSE_ICON;
+    btn.classList.add('is-playing');
+    btn.setAttribute('aria-label', 'Pause');
+  });
+
+  audio.addEventListener('pause', function() {
+    btn.innerHTML = PLAY_ICON;
+    btn.classList.remove('is-playing');
+    btn.setAttribute('aria-label', 'Play');
+  });
+
+  audio.addEventListener('timeupdate', function() {
+    if (!audio.duration) return;
+    fill.style.width = (audio.currentTime / audio.duration * 100) + '%';
+    curEl.textContent = fmt(audio.currentTime);
+  });
+
+  audio.addEventListener('loadedmetadata', function() {
+    durEl.textContent = fmt(audio.duration);
+  });
+
+  scrubber.addEventListener('click', function(e) {
+    if (!audio.duration) return;
+    var rect = scrubber.getBoundingClientRect();
+    audio.currentTime = ((e.clientX - rect.left) / rect.width) * audio.duration;
+  });
+})();
+
+/* ─── TOC scrollspy ─── */
+(function() {
+  var blocks  = document.querySelectorAll('.tx-block');
+  var items   = document.querySelectorAll('.tx-toc__item');
+  if (!blocks.length || !items.length) return;
+
+  function update() {
+    var sy = window.scrollY + 140;
+    var active = 0;
+    blocks.forEach(function(b, i) { if (sy >= b.offsetTop) active = i; });
+    items.forEach(function(item, i) { item.classList.toggle('is-active', i === active); });
+  }
+
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update, { passive: true });
+  update();
+})();
+</script>
+</body>
+</html>
